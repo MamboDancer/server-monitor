@@ -1,0 +1,742 @@
+18.11.2025 14:31:54 [DEBUG] HW revision: B
+18.11.2025 14:31:54 [DEBUG] Auto detected COM port: COM4
+18.11.2025 14:31:57 [WARNING] Device not recognised (short response to HELLO)
+18.11.2025 14:32:15 [DEBUG] HW revision: A
+18.11.2025 14:32:15 [DEBUG] Auto detected COM port: COM4
+18.11.2025 14:32:15 [INFO] Display reset (COM port may change)...
+18.11.2025 14:32:21 [DEBUG] Static COM port: COM4
+18.11.2025 14:32:21 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 14:32:21 [DEBUG] Bitmap had.png is now loaded in the cache
+18.11.2025 14:33:04 [DEBUG] HW revision: A
+18.11.2025 14:33:04 [DEBUG] Auto detected COM port: COM4
+18.11.2025 14:33:04 [INFO] Display reset (COM port may change)...
+18.11.2025 14:33:09 [DEBUG] Static COM port: COM4
+18.11.2025 14:33:09 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 14:33:09 [DEBUG] Bitmap had.png is now loaded in the cache
+18.11.2025 14:33:27 [DEBUG] HW revision: A
+18.11.2025 14:33:27 [DEBUG] Auto detected COM port: COM4
+18.11.2025 14:33:27 [INFO] Display reset (COM port may change)...
+18.11.2025 14:33:32 [DEBUG] Static COM port: COM4
+18.11.2025 14:33:32 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 14:34:35 [DEBUG] HW revision: A
+18.11.2025 14:34:35 [DEBUG] Auto detected COM port: COM4
+18.11.2025 14:34:35 [INFO] Display reset (COM port may change)...
+18.11.2025 14:34:40 [DEBUG] Static COM port: COM4
+18.11.2025 14:34:40 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 14:34:54 [DEBUG] HW revision: A
+18.11.2025 14:34:54 [DEBUG] Auto detected COM port: COM4
+18.11.2025 14:34:54 [INFO] Display reset (COM port may change)...
+18.11.2025 14:34:59 [DEBUG] Static COM port: COM4
+18.11.2025 14:34:59 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 14:35:03 [DEBUG] HW revision: A
+18.11.2025 14:35:03 [DEBUG] Auto detected COM port: COM4
+18.11.2025 14:35:03 [INFO] Display reset (COM port may change)...
+18.11.2025 14:35:08 [DEBUG] Static COM port: COM4
+18.11.2025 14:35:08 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 14:35:19 [DEBUG] HW revision: A
+18.11.2025 14:35:19 [DEBUG] Auto detected COM port: COM4
+18.11.2025 14:35:19 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 14:35:25 [DEBUG] HW revision: A
+18.11.2025 14:35:25 [DEBUG] Auto detected COM port: COM4
+18.11.2025 14:35:25 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 14:35:41 [DEBUG] HW revision: A
+18.11.2025 14:35:41 [DEBUG] Auto detected COM port: COM4
+18.11.2025 14:35:41 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 14:37:42 [DEBUG] HW revision: A
+18.11.2025 14:37:42 [DEBUG] Auto detected COM port: COM4
+18.11.2025 14:37:42 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 14:38:34 [DEBUG] HW revision: A
+18.11.2025 14:38:34 [DEBUG] Auto detected COM port: COM4
+18.11.2025 14:38:34 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 14:39:25 [DEBUG] HW revision: A
+18.11.2025 14:39:25 [DEBUG] Auto detected COM port: COM4
+18.11.2025 14:39:25 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 14:39:35 [DEBUG] HW revision: A
+18.11.2025 14:39:35 [DEBUG] Auto detected COM port: COM4
+18.11.2025 14:39:35 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 14:39:54 [DEBUG] HW revision: A
+18.11.2025 14:39:54 [DEBUG] Auto detected COM port: COM4
+18.11.2025 14:39:54 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 14:40:11 [DEBUG] HW revision: A
+18.11.2025 14:40:11 [DEBUG] Auto detected COM port: COM4
+18.11.2025 14:40:11 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 14:40:31 [DEBUG] HW revision: A
+18.11.2025 14:40:31 [DEBUG] Auto detected COM port: COM4
+18.11.2025 14:40:31 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 14:41:02 [DEBUG] HW revision: A
+18.11.2025 14:41:02 [DEBUG] Auto detected COM port: COM4
+18.11.2025 14:41:02 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 14:42:45 [DEBUG] HW revision: A
+18.11.2025 14:42:45 [DEBUG] Auto detected COM port: COM4
+18.11.2025 14:42:45 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 14:42:59 [DEBUG] HW revision: A
+18.11.2025 14:42:59 [DEBUG] Auto detected COM port: COM4
+18.11.2025 14:42:59 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 14:43:14 [DEBUG] HW revision: C
+18.11.2025 14:43:14 [ERROR] Cannot find COM port automatically, please run Configuration again and select COM port manually
+18.11.2025 14:43:18 [DEBUG] HW revision: C
+18.11.2025 14:43:18 [ERROR] Cannot find COM port automatically, please run Configuration again and select COM port manually
+18.11.2025 14:43:22 [DEBUG] HW revision: D
+18.11.2025 14:43:22 [ERROR] Cannot find COM port automatically, please run Configuration again and select COM port manually
+18.11.2025 14:43:32 [DEBUG] HW revision: A
+18.11.2025 14:43:32 [DEBUG] Auto detected COM port: COM4
+18.11.2025 14:43:32 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 14:43:43 [DEBUG] HW revision: B
+18.11.2025 14:43:43 [DEBUG] Auto detected COM port: COM4
+18.11.2025 14:43:44 [WARNING] Device not recognised (short response to HELLO)
+18.11.2025 14:43:48 [DEBUG] HW revision: A
+18.11.2025 14:43:48 [DEBUG] Auto detected COM port: COM4
+18.11.2025 14:43:48 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 14:44:02 [DEBUG] HW revision: A
+18.11.2025 14:44:02 [DEBUG] Auto detected COM port: COM4
+18.11.2025 14:44:02 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 14:46:07 [INFO] Loading theme 3.5inchTheme2 from res\themes\3.5inchTheme2\theme.yaml
+18.11.2025 14:46:08 [WARNING] Cannot find valid DISPLAY_SIZE property in selected theme 3.5inchTheme2, defaulting to 3.5"
+18.11.2025 14:46:08 [DEBUG] HW revision: A
+18.11.2025 14:46:08 [DEBUG] Auto detected COM port: COM4
+18.11.2025 14:46:08 [WARNING] Cannot find valid DISPLAY_SIZE property in selected theme 3.5inchTheme2, defaulting to 3.5"
+18.11.2025 14:46:08 [DEBUG] HW revision: A
+18.11.2025 14:46:08 [DEBUG] Auto detected COM port: COM4
+18.11.2025 14:46:08 [ERROR] Cannot open COM port COM4: could not open port 'COM4': PermissionError(13, 'Access is denied.', None, 5)
+18.11.2025 14:46:27 [DEBUG] HW revision: A
+18.11.2025 14:46:27 [DEBUG] Auto detected COM port: COM4
+18.11.2025 14:46:27 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 14:46:50 [DEBUG] HW revision: A
+18.11.2025 14:46:50 [DEBUG] Auto detected COM port: COM4
+18.11.2025 14:46:50 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 14:46:51 [INFO] Display reset (COM port may change)...
+18.11.2025 14:46:56 [DEBUG] Static COM port: COM4
+18.11.2025 14:50:11 [DEBUG] HW revision: A
+18.11.2025 14:50:11 [DEBUG] Auto detected COM port: COM4
+18.11.2025 14:50:11 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 14:50:12 [INFO] Display reset (COM port may change)...
+18.11.2025 14:50:17 [DEBUG] Static COM port: COM4
+18.11.2025 14:52:06 [DEBUG] HW revision: A
+18.11.2025 14:52:06 [DEBUG] Auto detected COM port: COM4
+18.11.2025 14:52:06 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 14:52:11 [DEBUG] HW revision: A
+18.11.2025 14:52:11 [DEBUG] Auto detected COM port: COM4
+18.11.2025 14:52:11 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 14:52:20 [DEBUG] HW revision: A
+18.11.2025 14:52:20 [DEBUG] Auto detected COM port: COM4
+18.11.2025 14:52:20 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 14:52:39 [DEBUG] HW revision: A
+18.11.2025 14:52:39 [DEBUG] Auto detected COM port: COM4
+18.11.2025 14:52:39 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 14:52:44 [DEBUG] HW revision: A
+18.11.2025 14:52:44 [DEBUG] Auto detected COM port: COM4
+18.11.2025 14:52:44 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 14:52:50 [DEBUG] HW revision: A
+18.11.2025 14:52:50 [DEBUG] Auto detected COM port: COM4
+18.11.2025 14:52:50 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 14:53:14 [DEBUG] HW revision: A
+18.11.2025 14:53:14 [DEBUG] Auto detected COM port: COM4
+18.11.2025 14:53:14 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 14:53:22 [DEBUG] HW revision: A
+18.11.2025 14:53:22 [DEBUG] Auto detected COM port: COM4
+18.11.2025 14:53:22 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 14:54:02 [DEBUG] HW revision: A
+18.11.2025 14:54:02 [DEBUG] Auto detected COM port: COM4
+18.11.2025 14:54:02 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 14:55:01 [DEBUG] HW revision: A
+18.11.2025 14:55:01 [DEBUG] Auto detected COM port: COM4
+18.11.2025 14:55:01 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 14:55:11 [DEBUG] HW revision: A
+18.11.2025 14:55:11 [DEBUG] Auto detected COM port: COM4
+18.11.2025 14:55:11 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 14:55:24 [DEBUG] HW revision: A
+18.11.2025 14:55:24 [DEBUG] Auto detected COM port: COM4
+18.11.2025 14:55:24 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 14:56:07 [DEBUG] HW revision: A
+18.11.2025 14:56:07 [DEBUG] Auto detected COM port: COM4
+18.11.2025 14:56:07 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 14:56:20 [DEBUG] HW revision: A
+18.11.2025 14:56:20 [DEBUG] Auto detected COM port: COM4
+18.11.2025 14:56:20 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 14:58:00 [DEBUG] HW revision: A
+18.11.2025 14:58:00 [DEBUG] Auto detected COM port: COM4
+18.11.2025 14:58:00 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 14:58:19 [DEBUG] HW revision: A
+18.11.2025 14:58:19 [DEBUG] Auto detected COM port: COM4
+18.11.2025 14:58:19 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 14:59:12 [DEBUG] HW revision: A
+18.11.2025 14:59:12 [DEBUG] Auto detected COM port: COM4
+18.11.2025 14:59:12 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 14:59:39 [DEBUG] HW revision: A
+18.11.2025 14:59:39 [DEBUG] Auto detected COM port: COM4
+18.11.2025 14:59:39 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 15:00:51 [DEBUG] HW revision: A
+18.11.2025 15:00:51 [DEBUG] Auto detected COM port: COM4
+18.11.2025 15:00:51 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 15:01:22 [DEBUG] HW revision: A
+18.11.2025 15:01:22 [DEBUG] Auto detected COM port: COM4
+18.11.2025 15:01:22 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 15:01:39 [DEBUG] HW revision: A
+18.11.2025 15:01:39 [DEBUG] Auto detected COM port: COM4
+18.11.2025 15:01:39 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 15:03:46 [DEBUG] HW revision: A
+18.11.2025 15:03:46 [DEBUG] Auto detected COM port: COM4
+18.11.2025 15:03:46 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 15:08:41 [DEBUG] HW revision: A
+18.11.2025 15:08:41 [DEBUG] Auto detected COM port: COM4
+18.11.2025 15:08:41 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 15:09:04 [DEBUG] HW revision: A
+18.11.2025 15:09:04 [DEBUG] Auto detected COM port: COM4
+18.11.2025 15:09:04 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 15:09:24 [DEBUG] HW revision: A
+18.11.2025 15:09:24 [DEBUG] Auto detected COM port: COM4
+18.11.2025 15:09:24 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 15:09:40 [DEBUG] HW revision: A
+18.11.2025 15:09:40 [DEBUG] Auto detected COM port: COM4
+18.11.2025 15:09:40 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 15:09:57 [DEBUG] HW revision: A
+18.11.2025 15:09:57 [DEBUG] Auto detected COM port: COM4
+18.11.2025 15:09:57 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 15:10:20 [DEBUG] HW revision: A
+18.11.2025 15:10:20 [DEBUG] Auto detected COM port: COM4
+18.11.2025 15:10:20 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 15:10:29 [DEBUG] HW revision: A
+18.11.2025 15:10:29 [DEBUG] Auto detected COM port: COM4
+18.11.2025 15:10:29 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 15:10:37 [DEBUG] HW revision: A
+18.11.2025 15:10:37 [DEBUG] Auto detected COM port: COM4
+18.11.2025 15:10:37 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 15:10:44 [DEBUG] HW revision: A
+18.11.2025 15:10:44 [DEBUG] Auto detected COM port: COM4
+18.11.2025 15:10:44 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 15:10:56 [DEBUG] HW revision: A
+18.11.2025 15:10:56 [DEBUG] Auto detected COM port: COM4
+18.11.2025 15:10:56 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 15:22:31 [DEBUG] HW revision: A
+18.11.2025 15:22:31 [DEBUG] Auto detected COM port: COM4
+18.11.2025 15:22:31 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 15:22:36 [DEBUG] HW revision: A
+18.11.2025 15:22:36 [DEBUG] Auto detected COM port: COM4
+18.11.2025 15:22:36 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 15:22:40 [DEBUG] HW revision: A
+18.11.2025 15:22:40 [DEBUG] Auto detected COM port: COM4
+18.11.2025 15:22:40 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 15:22:49 [DEBUG] HW revision: A
+18.11.2025 15:22:49 [DEBUG] Auto detected COM port: COM4
+18.11.2025 15:22:49 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 15:25:18 [DEBUG] HW revision: A
+18.11.2025 15:25:18 [DEBUG] Auto detected COM port: COM4
+18.11.2025 15:25:18 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 16:51:54 [DEBUG] HW revision: A
+18.11.2025 16:51:54 [DEBUG] Auto detected COM port: COM4
+18.11.2025 16:51:54 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 16:53:00 [DEBUG] HW revision: A
+18.11.2025 16:53:00 [DEBUG] Auto detected COM port: COM4
+18.11.2025 16:53:00 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 16:53:22 [DEBUG] HW revision: A
+18.11.2025 16:53:22 [DEBUG] Auto detected COM port: COM4
+18.11.2025 16:53:22 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 16:53:33 [DEBUG] HW revision: A
+18.11.2025 16:53:33 [DEBUG] Auto detected COM port: COM4
+18.11.2025 16:53:33 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 16:53:45 [DEBUG] HW revision: A
+18.11.2025 16:53:45 [DEBUG] Auto detected COM port: COM4
+18.11.2025 16:53:45 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 16:53:56 [DEBUG] HW revision: A
+18.11.2025 16:53:56 [DEBUG] Auto detected COM port: COM4
+18.11.2025 16:53:56 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 16:54:03 [DEBUG] HW revision: A
+18.11.2025 16:54:03 [DEBUG] Auto detected COM port: COM4
+18.11.2025 16:54:03 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 16:54:35 [DEBUG] HW revision: A
+18.11.2025 16:54:35 [DEBUG] Auto detected COM port: COM4
+18.11.2025 16:54:35 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 16:54:39 [DEBUG] HW revision: A
+18.11.2025 16:54:39 [DEBUG] Auto detected COM port: COM4
+18.11.2025 16:54:39 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 16:55:45 [DEBUG] HW revision: A
+18.11.2025 16:55:45 [DEBUG] Auto detected COM port: COM4
+18.11.2025 16:55:45 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 16:55:55 [DEBUG] HW revision: A
+18.11.2025 16:55:55 [DEBUG] Auto detected COM port: COM4
+18.11.2025 16:55:55 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 16:56:01 [DEBUG] HW revision: A
+18.11.2025 16:56:01 [DEBUG] Auto detected COM port: COM4
+18.11.2025 16:56:01 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 16:56:09 [DEBUG] HW revision: A
+18.11.2025 16:56:09 [DEBUG] Auto detected COM port: COM4
+18.11.2025 16:56:09 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 16:56:16 [DEBUG] HW revision: A
+18.11.2025 16:56:16 [DEBUG] Auto detected COM port: COM4
+18.11.2025 16:56:16 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 16:58:15 [DEBUG] HW revision: A
+18.11.2025 16:58:15 [DEBUG] Auto detected COM port: COM4
+18.11.2025 16:58:15 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 16:58:26 [DEBUG] HW revision: A
+18.11.2025 16:58:26 [DEBUG] Auto detected COM port: COM4
+18.11.2025 16:58:26 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 16:58:36 [DEBUG] HW revision: A
+18.11.2025 16:58:36 [DEBUG] Auto detected COM port: COM4
+18.11.2025 16:58:36 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 16:58:43 [DEBUG] HW revision: A
+18.11.2025 16:58:43 [DEBUG] Auto detected COM port: COM4
+18.11.2025 16:58:43 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 16:58:54 [DEBUG] HW revision: A
+18.11.2025 16:58:54 [DEBUG] Auto detected COM port: COM4
+18.11.2025 16:58:54 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:01:10 [DEBUG] HW revision: A
+18.11.2025 17:01:10 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:01:10 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:01:18 [DEBUG] HW revision: A
+18.11.2025 17:01:18 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:01:18 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:01:25 [DEBUG] HW revision: A
+18.11.2025 17:01:25 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:01:25 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:01:44 [DEBUG] HW revision: A
+18.11.2025 17:01:44 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:01:44 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:01:48 [DEBUG] HW revision: A
+18.11.2025 17:01:48 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:01:48 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:01:55 [DEBUG] HW revision: A
+18.11.2025 17:01:55 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:01:55 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:02:00 [DEBUG] HW revision: A
+18.11.2025 17:02:01 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:02:01 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:02:17 [DEBUG] HW revision: A
+18.11.2025 17:02:17 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:02:17 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:02:24 [DEBUG] HW revision: A
+18.11.2025 17:02:24 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:02:24 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:02:46 [DEBUG] HW revision: A
+18.11.2025 17:02:46 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:02:46 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:02:57 [DEBUG] HW revision: A
+18.11.2025 17:02:57 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:02:57 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:03:05 [DEBUG] HW revision: A
+18.11.2025 17:03:05 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:03:05 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:06:59 [DEBUG] HW revision: A
+18.11.2025 17:06:59 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:06:59 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:07:14 [DEBUG] HW revision: A
+18.11.2025 17:07:14 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:07:14 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:07:35 [DEBUG] HW revision: A
+18.11.2025 17:07:35 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:07:35 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:08:02 [DEBUG] HW revision: A
+18.11.2025 17:08:02 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:08:02 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:09:01 [DEBUG] HW revision: A
+18.11.2025 17:09:01 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:09:01 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:09:11 [DEBUG] HW revision: A
+18.11.2025 17:09:11 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:09:11 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:09:20 [DEBUG] HW revision: A
+18.11.2025 17:09:20 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:09:20 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:09:31 [DEBUG] HW revision: A
+18.11.2025 17:09:31 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:09:31 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:09:43 [DEBUG] HW revision: A
+18.11.2025 17:09:43 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:09:43 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:10:58 [DEBUG] HW revision: A
+18.11.2025 17:10:58 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:10:58 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:11:13 [DEBUG] HW revision: A
+18.11.2025 17:11:13 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:11:13 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:11:27 [DEBUG] HW revision: A
+18.11.2025 17:11:27 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:11:27 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:11:37 [DEBUG] HW revision: A
+18.11.2025 17:11:37 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:11:37 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:11:46 [DEBUG] HW revision: A
+18.11.2025 17:11:46 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:11:46 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:26:38 [DEBUG] HW revision: A
+18.11.2025 17:26:38 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:26:38 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:27:18 [DEBUG] HW revision: A
+18.11.2025 17:27:18 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:27:18 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:27:29 [DEBUG] HW revision: A
+18.11.2025 17:27:29 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:27:29 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:27:43 [DEBUG] HW revision: A
+18.11.2025 17:27:43 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:27:43 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:27:58 [DEBUG] HW revision: A
+18.11.2025 17:27:58 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:27:58 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:28:12 [DEBUG] HW revision: A
+18.11.2025 17:28:12 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:28:12 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:28:32 [DEBUG] HW revision: A
+18.11.2025 17:28:32 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:28:32 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:28:55 [DEBUG] HW revision: A
+18.11.2025 17:28:55 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:28:55 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:32:12 [DEBUG] HW revision: A
+18.11.2025 17:32:12 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:32:12 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:32:26 [DEBUG] HW revision: A
+18.11.2025 17:32:26 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:32:26 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:32:49 [DEBUG] HW revision: A
+18.11.2025 17:32:49 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:32:49 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:33:04 [DEBUG] HW revision: A
+18.11.2025 17:33:04 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:33:04 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:33:34 [DEBUG] HW revision: A
+18.11.2025 17:33:34 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:33:34 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:34:27 [DEBUG] HW revision: A
+18.11.2025 17:34:27 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:34:27 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:34:41 [DEBUG] HW revision: A
+18.11.2025 17:34:41 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:34:41 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:34:52 [DEBUG] HW revision: A
+18.11.2025 17:34:53 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:34:53 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:35:22 [DEBUG] HW revision: A
+18.11.2025 17:35:22 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:35:22 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:35:35 [DEBUG] HW revision: A
+18.11.2025 17:35:35 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:35:35 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:35:51 [DEBUG] HW revision: A
+18.11.2025 17:35:51 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:35:51 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:36:00 [DEBUG] HW revision: A
+18.11.2025 17:36:00 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:36:00 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:36:10 [DEBUG] HW revision: A
+18.11.2025 17:36:10 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:36:10 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:36:21 [DEBUG] HW revision: A
+18.11.2025 17:36:21 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:36:21 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:36:26 [DEBUG] HW revision: A
+18.11.2025 17:36:26 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:36:26 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:36:32 [DEBUG] HW revision: A
+18.11.2025 17:36:32 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:36:32 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:36:35 [DEBUG] HW revision: A
+18.11.2025 17:36:35 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:36:35 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:36:45 [DEBUG] HW revision: A
+18.11.2025 17:36:45 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:36:45 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:36:52 [DEBUG] HW revision: A
+18.11.2025 17:36:52 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:36:52 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:37:16 [DEBUG] HW revision: A
+18.11.2025 17:37:17 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:37:17 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:37:28 [DEBUG] HW revision: A
+18.11.2025 17:37:28 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:37:28 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:37:40 [DEBUG] HW revision: A
+18.11.2025 17:37:40 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:37:40 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:37:45 [DEBUG] HW revision: A
+18.11.2025 17:37:45 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:37:45 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:37:53 [DEBUG] HW revision: A
+18.11.2025 17:37:53 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:37:53 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:38:23 [DEBUG] HW revision: A
+18.11.2025 17:38:23 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:38:23 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:38:27 [DEBUG] HW revision: A
+18.11.2025 17:38:27 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:38:27 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:39:10 [DEBUG] HW revision: A
+18.11.2025 17:39:10 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:39:10 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:39:15 [DEBUG] HW revision: A
+18.11.2025 17:39:15 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:39:15 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:39:20 [DEBUG] HW revision: A
+18.11.2025 17:39:20 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:39:20 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:41:50 [DEBUG] HW revision: A
+18.11.2025 17:41:50 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:41:50 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:43:04 [DEBUG] HW revision: A
+18.11.2025 17:43:04 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:43:04 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:43:12 [DEBUG] HW revision: A
+18.11.2025 17:43:12 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:43:12 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:43:22 [DEBUG] HW revision: A
+18.11.2025 17:43:22 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:43:22 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:43:26 [DEBUG] HW revision: A
+18.11.2025 17:43:26 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:43:26 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:43:31 [DEBUG] HW revision: A
+18.11.2025 17:43:31 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:43:31 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:43:36 [DEBUG] HW revision: A
+18.11.2025 17:43:36 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:43:36 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:43:42 [DEBUG] HW revision: A
+18.11.2025 17:43:42 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:43:42 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:43:53 [DEBUG] HW revision: A
+18.11.2025 17:43:53 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:43:53 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:44:04 [DEBUG] HW revision: A
+18.11.2025 17:44:04 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:44:04 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:44:15 [DEBUG] HW revision: A
+18.11.2025 17:44:15 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:44:15 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:44:16 [DEBUG] HW revision: A
+18.11.2025 17:44:16 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:44:16 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:44:22 [DEBUG] HW revision: A
+18.11.2025 17:44:22 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:44:22 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:44:32 [DEBUG] HW revision: A
+18.11.2025 17:44:32 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:44:32 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:44:45 [DEBUG] HW revision: A
+18.11.2025 17:44:45 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:44:45 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:44:50 [DEBUG] HW revision: A
+18.11.2025 17:44:50 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:44:50 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:45:00 [DEBUG] HW revision: A
+18.11.2025 17:45:00 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:45:00 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:45:09 [DEBUG] HW revision: A
+18.11.2025 17:45:09 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:45:09 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:45:14 [DEBUG] HW revision: A
+18.11.2025 17:45:14 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:45:14 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:45:22 [DEBUG] HW revision: A
+18.11.2025 17:45:22 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:45:22 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:45:27 [DEBUG] HW revision: A
+18.11.2025 17:45:27 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:45:27 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:45:34 [DEBUG] HW revision: A
+18.11.2025 17:45:34 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:45:34 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:45:41 [DEBUG] HW revision: A
+18.11.2025 17:45:41 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:45:41 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:45:49 [DEBUG] HW revision: A
+18.11.2025 17:45:49 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:45:49 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:45:54 [DEBUG] HW revision: A
+18.11.2025 17:45:54 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:45:54 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:46:03 [DEBUG] HW revision: A
+18.11.2025 17:46:03 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:46:03 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:47:31 [DEBUG] HW revision: A
+18.11.2025 17:47:31 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:47:31 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:50:11 [DEBUG] HW revision: A
+18.11.2025 17:50:11 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:50:11 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:50:30 [DEBUG] HW revision: A
+18.11.2025 17:50:30 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:50:30 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:50:53 [DEBUG] HW revision: A
+18.11.2025 17:50:53 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:50:53 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:51:01 [DEBUG] HW revision: A
+18.11.2025 17:51:01 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:51:01 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:51:15 [DEBUG] HW revision: A
+18.11.2025 17:51:15 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:51:15 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:51:34 [DEBUG] HW revision: A
+18.11.2025 17:51:34 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:51:34 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:51:45 [DEBUG] HW revision: A
+18.11.2025 17:51:45 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:51:45 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:52:13 [DEBUG] HW revision: A
+18.11.2025 17:52:13 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:52:13 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:53:39 [DEBUG] HW revision: A
+18.11.2025 17:53:39 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:53:39 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:53:52 [DEBUG] HW revision: A
+18.11.2025 17:53:52 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:53:52 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:53:59 [DEBUG] HW revision: A
+18.11.2025 17:53:59 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:53:59 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:54:13 [DEBUG] HW revision: A
+18.11.2025 17:54:13 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:54:13 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:54:31 [DEBUG] HW revision: A
+18.11.2025 17:54:31 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:54:31 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:54:37 [DEBUG] HW revision: A
+18.11.2025 17:54:37 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:54:37 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:54:53 [DEBUG] HW revision: A
+18.11.2025 17:54:53 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:54:53 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:55:01 [DEBUG] HW revision: A
+18.11.2025 17:55:01 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:55:01 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:55:30 [DEBUG] HW revision: A
+18.11.2025 17:55:30 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:55:30 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:56:50 [DEBUG] HW revision: A
+18.11.2025 17:56:50 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:56:50 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:57:03 [DEBUG] HW revision: A
+18.11.2025 17:57:03 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:57:03 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:57:08 [DEBUG] HW revision: A
+18.11.2025 17:57:08 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:57:08 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:57:18 [DEBUG] HW revision: A
+18.11.2025 17:57:18 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:57:18 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:57:28 [DEBUG] HW revision: A
+18.11.2025 17:57:28 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:57:28 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 17:57:36 [DEBUG] HW revision: A
+18.11.2025 17:57:36 [DEBUG] Auto detected COM port: COM4
+18.11.2025 17:57:36 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 18:00:23 [DEBUG] HW revision: A
+18.11.2025 18:00:23 [DEBUG] Auto detected COM port: COM4
+18.11.2025 18:00:23 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 18:01:06 [DEBUG] HW revision: A
+18.11.2025 18:01:06 [DEBUG] Auto detected COM port: COM4
+18.11.2025 18:01:06 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 18:01:16 [DEBUG] HW revision: A
+18.11.2025 18:01:16 [DEBUG] Auto detected COM port: COM4
+18.11.2025 18:01:16 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 18:01:24 [DEBUG] HW revision: A
+18.11.2025 18:01:24 [DEBUG] Auto detected COM port: COM4
+18.11.2025 18:01:24 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 18:01:55 [DEBUG] HW revision: A
+18.11.2025 18:01:55 [DEBUG] Auto detected COM port: COM4
+18.11.2025 18:01:55 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 18:01:55 [DEBUG] Bitmap bg.jpg is now loaded in the cache
+18.11.2025 18:02:08 [DEBUG] HW revision: A
+18.11.2025 18:02:08 [DEBUG] Auto detected COM port: COM4
+18.11.2025 18:02:08 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 18:02:08 [DEBUG] Bitmap bg.jpg is now loaded in the cache
+18.11.2025 18:02:42 [DEBUG] HW revision: A
+18.11.2025 18:02:42 [DEBUG] Auto detected COM port: COM4
+18.11.2025 18:02:42 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 18:02:42 [DEBUG] Bitmap bg.jpg is now loaded in the cache
+18.11.2025 18:02:52 [DEBUG] HW revision: A
+18.11.2025 18:02:52 [DEBUG] Auto detected COM port: COM4
+18.11.2025 18:02:52 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 18:02:52 [DEBUG] Bitmap bg.jpg is now loaded in the cache
+18.11.2025 18:08:18 [DEBUG] HW revision: A
+18.11.2025 18:08:18 [DEBUG] Auto detected COM port: COM4
+18.11.2025 18:08:18 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 18:08:18 [DEBUG] Bitmap bg.jpg is now loaded in the cache
+18.11.2025 18:08:24 [DEBUG] HW revision: A
+18.11.2025 18:08:24 [DEBUG] Auto detected COM port: COM4
+18.11.2025 18:08:24 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 18:08:24 [DEBUG] Bitmap bg.jpg is now loaded in the cache
+18.11.2025 18:09:09 [DEBUG] HW revision: A
+18.11.2025 18:09:09 [DEBUG] Auto detected COM port: COM4
+18.11.2025 18:09:09 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 18:09:09 [DEBUG] Bitmap bg.jpg is now loaded in the cache
+18.11.2025 18:09:18 [DEBUG] HW revision: A
+18.11.2025 18:09:18 [DEBUG] Auto detected COM port: COM4
+18.11.2025 18:09:18 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 18:09:18 [DEBUG] Bitmap bg.jpg is now loaded in the cache
+18.11.2025 18:09:23 [DEBUG] HW revision: A
+18.11.2025 18:09:23 [DEBUG] Auto detected COM port: COM4
+18.11.2025 18:09:23 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 18:09:23 [DEBUG] Bitmap bg.jpg is now loaded in the cache
+18.11.2025 18:09:28 [DEBUG] HW revision: A
+18.11.2025 18:09:28 [DEBUG] Auto detected COM port: COM4
+18.11.2025 18:09:28 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 18:09:28 [DEBUG] Bitmap bg.jpg is now loaded in the cache
+18.11.2025 18:09:34 [DEBUG] HW revision: A
+18.11.2025 18:09:34 [DEBUG] Auto detected COM port: COM4
+18.11.2025 18:09:34 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 18:09:34 [DEBUG] Bitmap bg.jpg is now loaded in the cache
+18.11.2025 18:09:43 [DEBUG] HW revision: A
+18.11.2025 18:09:43 [DEBUG] Auto detected COM port: COM4
+18.11.2025 18:09:43 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 18:09:43 [DEBUG] Bitmap bg.jpg is now loaded in the cache
+18.11.2025 18:10:18 [DEBUG] HW revision: A
+18.11.2025 18:10:18 [DEBUG] Auto detected COM port: COM4
+18.11.2025 18:10:18 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 18:10:18 [DEBUG] Bitmap bg.jpg is now loaded in the cache
+18.11.2025 18:10:48 [DEBUG] HW revision: A
+18.11.2025 18:10:48 [DEBUG] Auto detected COM port: COM4
+18.11.2025 18:10:48 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 18:10:48 [DEBUG] Bitmap bg.jpg is now loaded in the cache
+18.11.2025 18:10:53 [DEBUG] HW revision: A
+18.11.2025 18:10:53 [DEBUG] Auto detected COM port: COM4
+18.11.2025 18:10:53 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 18:10:53 [DEBUG] Bitmap bg.jpg is now loaded in the cache
+18.11.2025 18:11:04 [DEBUG] HW revision: A
+18.11.2025 18:11:04 [DEBUG] Auto detected COM port: COM4
+18.11.2025 18:11:04 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 18:11:04 [DEBUG] Bitmap bg.jpg is now loaded in the cache
+18.11.2025 18:11:14 [DEBUG] HW revision: A
+18.11.2025 18:11:14 [DEBUG] Auto detected COM port: COM4
+18.11.2025 18:11:14 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 18:11:14 [DEBUG] Bitmap bg.jpg is now loaded in the cache
+18.11.2025 18:11:20 [DEBUG] HW revision: A
+18.11.2025 18:11:20 [DEBUG] Auto detected COM port: COM4
+18.11.2025 18:11:20 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 18:11:20 [DEBUG] Bitmap bg.jpg is now loaded in the cache
+18.11.2025 18:11:26 [DEBUG] HW revision: A
+18.11.2025 18:11:26 [DEBUG] Auto detected COM port: COM4
+18.11.2025 18:11:26 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 18:11:26 [DEBUG] Bitmap bg.jpg is now loaded in the cache
+18.11.2025 18:11:33 [DEBUG] HW revision: A
+18.11.2025 18:11:33 [DEBUG] Auto detected COM port: COM4
+18.11.2025 18:11:33 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 18:11:33 [DEBUG] Bitmap bg.jpg is now loaded in the cache
+18.11.2025 18:12:39 [DEBUG] HW revision: A
+18.11.2025 18:12:39 [ERROR] Cannot find COM port automatically, please run Configuration again and select COM port manually
+18.11.2025 18:12:42 [DEBUG] HW revision: A
+18.11.2025 18:12:42 [ERROR] Cannot find COM port automatically, please run Configuration again and select COM port manually
+18.11.2025 18:12:54 [DEBUG] HW revision: A
+18.11.2025 18:12:54 [DEBUG] Auto detected COM port: COM4
+18.11.2025 18:12:54 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 18:12:54 [DEBUG] Bitmap bg.jpg is now loaded in the cache
+18.11.2025 18:13:08 [DEBUG] HW revision: A
+18.11.2025 18:13:08 [DEBUG] Auto detected COM port: COM4
+18.11.2025 18:13:08 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 18:13:08 [DEBUG] Bitmap bg.jpg is now loaded in the cache
+18.11.2025 18:13:12 [ERROR] SerialException: Failed to send serial data to device. Closing and reopening COM port before retrying once.
+18.11.2025 18:13:13 [DEBUG] HW revision: A
+18.11.2025 18:13:13 [ERROR] Cannot find COM port automatically, please run Configuration again and select COM port manually
+18.11.2025 18:13:43 [DEBUG] HW revision: A
+18.11.2025 18:13:43 [ERROR] Cannot find COM port automatically, please run Configuration again and select COM port manually
+18.11.2025 18:14:02 [DEBUG] HW revision: A
+18.11.2025 18:14:02 [ERROR] Cannot find COM port automatically, please run Configuration again and select COM port manually
+18.11.2025 18:14:09 [DEBUG] HW revision: A
+18.11.2025 18:14:09 [DEBUG] Auto detected COM port: COM4
+18.11.2025 18:14:10 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 18:14:10 [DEBUG] Bitmap bg.jpg is now loaded in the cache
+18.11.2025 18:14:13 [ERROR] SerialException: Failed to send serial data to device. Closing and reopening COM port before retrying once.
+18.11.2025 18:14:14 [DEBUG] Static COM port: COM4
+18.11.2025 18:14:14 [ERROR] Cannot open COM port COM4: could not open port 'COM4': FileNotFoundError(2, 'The system cannot find the file specified.', None, 2)
+18.11.2025 18:14:21 [DEBUG] HW revision: A
+18.11.2025 18:14:21 [DEBUG] Auto detected COM port: COM4
+18.11.2025 18:14:21 [DEBUG] HW sub-revision: SubRevision.USBMONITOR_3_5
+18.11.2025 18:14:21 [DEBUG] Bitmap bg.jpg is now loaded in the cache
